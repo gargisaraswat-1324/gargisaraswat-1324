@@ -74,9 +74,7 @@ When I'm away from my laptop, you'll probably find me:
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gargisaraswat-1324&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -86,7 +84,7 @@ When I'm away from my laptop, you'll probably find me:
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=gargisaraswat-1324&theme=tokyonight&hide_border=true"/>
 
 </p>
 
